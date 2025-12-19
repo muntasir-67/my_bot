@@ -1,0 +1,16 @@
+twist_mux:
+  ros__parameters:
+    topics:
+      navigation:
+        topic: cmd_vel        # القناة القادمة من Nav2
+        timeout: 0.5
+        priority: 10
+      joystick:
+        topic: cmd_vel_joy    # 🔴 هام: يجب أن يطابق ما يخرج من teleop_node
+        timeout: 0.5
+        priority: 100         # أولوية أعلى من الملاحة (سيطرة كاملة)
+    locks:
+      e_stop:
+        topic: e_stop
+        timeout: 0.0
+        priority: 255

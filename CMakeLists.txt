@@ -32,9 +32,10 @@ if(BUILD_TESTING)
   ament_lint_auto_find_test_dependencies()
 endif()
 
+# 🔴 التعديل تم هنا: أضفنا maps للقائمة
 install(
-  DIRECTORY config description launch worlds
+  DIRECTORY config description launch worlds maps
   DESTINATION share/${PROJECT_NAME}
 )
 
-ament_package()
+ament_package() 

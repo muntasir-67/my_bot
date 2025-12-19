@@ -1,0 +1,7 @@
+teleop_node:
+  ros__parameters:
+    axis_linear: 1  # المحور الرأسي للسرعة
+    axis_angular: 0 # المحور الأفقي للدوران
+    scale_linear: 0.5 # السرعة القصوى
+    scale_angular: 0.5 # سرعة الدوران القصوى
+    enable_button: 0 # زر الأمان (غالباً الزر العلوي L1 أو LB)

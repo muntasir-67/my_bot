@@ -1,0 +1,74 @@
+[0.100s] Invoking command in '/home/muntasir/dev_ws/src/my_bot/build/my_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/muntasir/dev_ws/src/my_bot -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/muntasir/dev_ws/src/my_bot/install/my_bot
+[1.646s] -- The C compiler identification is GNU 11.4.0
+[2.387s] -- The CXX compiler identification is GNU 11.4.0
+[2.394s] -- Detecting C compiler ABI info
+[2.587s] -- Detecting C compiler ABI info - done
+[2.595s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.596s] -- Detecting C compile features
+[2.604s] -- Detecting C compile features - done
+[2.610s] -- Detecting CXX compiler ABI info
+[2.717s] -- Detecting CXX compiler ABI info - done
+[2.721s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.721s] -- Detecting CXX compile features
+[2.722s] -- Detecting CXX compile features - done
+[2.819s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.111s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.226s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.492s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.631s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.760s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.760s] -- Configured cppcheck include dirs: 
+[3.760s] -- Configured cppcheck exclude dirs and/or files: 
+[3.770s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.770s] -- Configured cpplint exclude dirs and/or files: 
+[3.771s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.772s] -- Added test 'lint_cmake' to check CMake code style
+[3.773s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.778s] -- Added test 'uncrustify' to check C / C++ code style
+[3.778s] -- Configured uncrustify additional arguments: 
+[3.779s] -- Added test 'xmllint' to check XML markup files
+[3.780s] -- Configuring done
+[3.781s] -- Generating done
+[3.782s] -- Build files have been written to: /home/muntasir/dev_ws/src/my_bot/build/my_bot
+[3.786s] Invoked command in '/home/muntasir/dev_ws/src/my_bot/build/my_bot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/muntasir/dev_ws/src/my_bot -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/muntasir/dev_ws/src/my_bot/install/my_bot
+[3.786s] Invoking command in '/home/muntasir/dev_ws/src/my_bot/build/my_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/muntasir/dev_ws/src/my_bot/build/my_bot -- -j8 -l8
+[3.814s] Invoked command in '/home/muntasir/dev_ws/src/my_bot/build/my_bot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/muntasir/dev_ws/src/my_bot/build/my_bot -- -j8 -l8
+[3.822s] Invoking command in '/home/muntasir/dev_ws/src/my_bot/build/my_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/muntasir/dev_ws/src/my_bot/build/my_bot
+[3.829s] -- Install configuration: ""
+[3.829s] -- Execute custom install script
+[3.830s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/config/empty.yaml
+[3.836s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/config/joystick.yaml
+[3.843s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/config/mapper_params_online_async.yaml
+[3.849s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/config/my_controllers.yaml
+[3.856s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/config/my_nav2_params.yaml
+[3.861s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/config/twist_mux.yaml
+[3.867s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/description/camera.xacro
+[3.872s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/description/gazebo_control.xacro
+[3.877s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/description/inertial_macros.xacro
+[3.882s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/description/lidar.xacro
+[3.887s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/description/robot.urdf.xacro
+[3.892s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/description/robot_core.xacro
+[3.897s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/launch/joystick.launch.py
+[3.902s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/launch/launch_sim.launch.py
+[3.907s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/launch/navigation.launch.py
+[3.912s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/launch/online_async_launch.py
+[3.918s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/launch/rsp.launch.py
+[3.923s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/launch/slam.launch.py
+[3.928s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/worlds/empty.world
+[3.933s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/worlds/obstacles.world
+[3.938s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/ament_index/resource_index/package_run_dependencies/my_bot
+[3.943s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/ament_index/resource_index/parent_prefix_path/my_bot
+[3.948s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/environment/ament_prefix_path.sh
+[3.953s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/environment/ament_prefix_path.dsv
+[3.958s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/environment/path.sh
+[3.963s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/environment/path.dsv
+[3.968s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/local_setup.bash
+[3.974s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/local_setup.sh
+[3.979s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/local_setup.zsh
+[3.984s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/local_setup.dsv
+[3.989s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/package.dsv
+[3.994s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/ament_index/resource_index/packages/my_bot
+[3.999s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/cmake/my_botConfig.cmake
+[4.004s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/cmake/my_botConfig-version.cmake
+[4.008s] -- Symlinking: /home/muntasir/dev_ws/src/my_bot/install/my_bot/share/my_bot/package.xml
+[4.015s] Invoked command in '/home/muntasir/dev_ws/src/my_bot/build/my_bot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/muntasir/dev_ws/src/my_bot/build/my_bot
